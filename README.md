@@ -1,5 +1,10 @@
 # BugTrace — Smart Error Log Analyzer
 
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-green?logo=springboot)
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue)
+
 BugTrace turns raw application log files into searchable incidents. Upload a real
 `.log`/`.txt` file and the application parses it line by line, classifies severity,
 normalizes volatile values (IDs, timestamps, numbers), groups repeated failures into
